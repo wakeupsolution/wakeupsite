@@ -1,42 +1,203 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- Main Website Pages -->
+  <url>
+    <loc>https://wakeupsolution.in/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>1.00</priority>
+  </url>
 
-<url>
-  <loc>https://wakeupsolution.in/</loc>
-  <lastmod>2026-06-14T18:09:34+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://wakeupsolution.in/about</loc>
-  <lastmod>2026-06-14T18:09:34+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://wakeupsolution.in/services</loc>
-  <lastmod>2026-06-14T18:09:34+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://wakeupsolution.in/package</loc>
-  <lastmod>2026-06-14T18:09:34+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://wakeupsolution.in/contact</loc>
-  <lastmod>2026-06-14T18:09:34+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://wakeupsolution.in/clientinfo</loc>
-  <lastmod>2026-06-14T18:09:34+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
+  <url>
+    <loc>https://wakeupsolution.in/about</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.80</priority>
+  </url>
 
+  <url>
+    <loc>https://wakeupsolution.in/services</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://wakeupsolution.in/package</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://wakeupsolution.in/contact</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://wakeupsolution.in/clientinfo</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Webinar Location Landing Pages -->
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/chennai</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/nungambakkam</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/t-nagar</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/anna-nagar</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/adyar</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/besant-nagar</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/alwarpet</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/kodambakkam</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/vadapalani</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/saligramam</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/virugambakkam</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/ashok-nagar</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/kk-nagar</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/mylapore</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/royapettah</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/egmore</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/kilpauk</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/guindy</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/velachery</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/omr</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/perungudi</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/thoraipakkam</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/sholinganallur</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/pallikaranai</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/medavakkam</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/ecr</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/injambakkam</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/thiruvanmiyur</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/pallavaram</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/tambaram</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/chromepet</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/porur</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/mogappair</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/ambattur</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/poonamallee</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/avadi</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/kotturpuram</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/neelankarai</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/thiruvallur</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://wakeupsolution.in/special-services/webinar/chengalpattu</loc>
+    <priority>0.80</priority>
+  </url>
 
 </urlset>

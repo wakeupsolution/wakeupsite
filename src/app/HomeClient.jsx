@@ -16,7 +16,7 @@ export default function Home() {
       subtitle:
         "High-speed business websites and ad landing pages with 1-click WhatsApp, mobile responsiveness, and 1-year domain & hosting.",
       ctaText: "Explore Web Packages",
-      ctaHref: "/packages",
+      ctaHref: "/package",
     },
     {
       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1920&q=80",
@@ -257,9 +257,7 @@ Website Designing, SEO & Digital Marketing Company in Chennai | WakeUp Solution
           SECTION 2: TECH STACK MARQUEE
       ========================================= */}
       <section className="w-full relative overflow-hidden py-9 z-10 border-b border-slate-200 bg-white">
-        <p className="text-slate-500 text-xs uppercase tracking-widest mb-6 text-center font-extrabold">
-          Trusted Stack Powering Fast Websites, Apps &amp; Ad Funnels
-        </p>
+        
         <div className="absolute top-0 left-0 w-20 md:w-32 h-full bg-gradient-to-r from-white to-transparent z-20 pointer-events-none" />
         <div className="absolute top-0 right-0 w-20 md:w-32 h-full bg-gradient-to-l from-white to-transparent z-20 pointer-events-none" />
         <motion.div
@@ -705,7 +703,7 @@ Website Designing, SEO & Digital Marketing Company in Chennai | WakeUp Solution
                   Start Your Project →
                 </Link>
                 <Link
-                  href="/packages"
+                  href="/package"
                   className="bg-white/10 border border-white/15 text-white font-bold py-4 px-8 rounded-full hover:bg-white/15 transition-all"
                 >
                   Compare Packages
