@@ -1,5 +1,7 @@
-import nodemailer from "nodemailer";
 
+import nodemailer from 'nodemailer';
+    console.log(process.env.EMAIL_USER);
+    console.log(process.env.EMAIL_PASSWORD);
 let lastRequestTime = 0; // simple rate limit
 
 export async function POST(req) {
@@ -24,11 +26,14 @@ export async function POST(req) {
     lastRequestTime = now;
 
     // ✅ 3. Transporter (secure)
+
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: "smtp.gmail.com",
+      port: 587,
+      secure: false,
       auth: {
         user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
+        pass: process.env.EMAIL_PASSWORD,
       },
     });
 
@@ -61,9 +66,11 @@ export async function POST(req) {
     });
 
     return Response.json({ success: true });
-
   } catch (error) {
     console.log(error);
-    return Response.json({ success: false });
+    return Response.json({
+      message: error,
+      success: false,
+    });
   }
 }
