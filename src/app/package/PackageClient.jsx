@@ -12,7 +12,7 @@ export default function PackageClient() {
       tag: "Launch Fast",
       price: "12,000",
       period: "/ Year",
-      highlightStat: "5 Pages + 3 Keywords + 5 Locations",
+      highlightStat: "12 Pages + 3 Keywords + 5 Locations",
       desc: "For businesses starting online",
       isPopular: false,
       theme: {
@@ -24,7 +24,7 @@ export default function PackageClient() {
         btn: "bg-slate-900 text-white hover:bg-slate-800",
       },
       features: [
-        "5-page professional website",
+        "12-page professional website",
         "Domain & hosting (1 year)",
         "Mobile-responsive design",
         "Basic SEO setup",
