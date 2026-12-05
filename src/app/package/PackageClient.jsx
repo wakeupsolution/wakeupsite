@@ -41,7 +41,7 @@ export default function PackageClient() {
       tag: "Most Popular",
       price: "20,000",
       period: "/ Year",
-      highlightStat: "FREE Website + 6 Keywords + 30 Locations",
+      highlightStat: "FREE Website + 6 Keywords + 20 Locations",
       desc: "Complete growth engine with free web build & local dominance.",
       isPopular: true,
       theme: {
