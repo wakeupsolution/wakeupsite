@@ -56,7 +56,7 @@ export default function PackageClient() {
         "FREE website development",
         "Domain & hosting (1 year)",
         "6 strategic keywords",
-        "30 target locations",
+        "20 target locations",
         "SEO optimization",
         "Local SEO",
         "AEO optimization",
