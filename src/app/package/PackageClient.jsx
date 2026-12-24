@@ -12,7 +12,7 @@ export default function PackageClient() {
       tag: "Launch Fast",
       price: "12,000",
       period: "/ Year",
-      highlightStat: "12 Pages + 3 Keywords + 5 Locations",
+      highlightStat: "10 Pages + 3 Keywords + 5 Locations",
       desc: "For businesses starting online",
       isPopular: false,
       theme: {
@@ -24,7 +24,7 @@ export default function PackageClient() {
         btn: "bg-slate-900 text-white hover:bg-slate-800",
       },
       features: [
-        "12-page professional website",
+        "10-page professional website",
         "Domain & hosting (1 year)",
         "Mobile-responsive design",
         "Basic SEO setup",
@@ -73,7 +73,7 @@ export default function PackageClient() {
       tag: "Max Visibility",
       price: "35,000",
       period: "/ Year",
-      highlightStat: "10 Keywords + 50 Locations + AI/GEO",
+      highlightStat: "10 Keywords + 20 Locations + AI/GEO",
       desc: "For businesses wanting stronger digital visibility",
       isPopular: false,
       theme: {
@@ -88,7 +88,7 @@ export default function PackageClient() {
         "Premium website development",
         "Domain & hosting (1 year)",
         "10 strategic keywords",
-        "50 target locations",
+        "20 target locations",
         "Advanced SEO",
         "Advanced Local SEO",
         "AEO optimization",

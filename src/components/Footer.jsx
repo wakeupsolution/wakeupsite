@@ -242,22 +242,28 @@ export default function Footer() {
             © {new Date().getFullYear()} WakeUp Solution. All rights reserved.
           </p>
         </div>
-      </div> 
+      </div>
       {loadSDK && (
-        <Script
-          id="ecommerce-sdk"
-          src="https://eco-api.wakeupsolution.in/sdk/ecommerce.js"
-          data-store-key="pk_test_ibTC5AKBvCV-hSHufIm8I86n6VYpCjls4tSczL63g6A"
-          strategy="afterInteractive"
-          onLoad={() => {
-            setSdkLoaded(true);
-            window.Ecommerce?.open();
-          }}
-          onError={() => {
-            console.error("Ecommerce SDK failed to load");
-            setLoadSDK(false);
-          }}
-        />
+      <Script
+  id="ecommerce-sdk"
+  src="https://eco-api.wakeupsolution.in/sdk/ecommerce.js"
+data-store-key="pk_test_ibTC5AKBvCV-hSHufIm8I86n6VYpCjls4tSczL63g6A"
+  strategy="afterInteractive"
+  onLoad={() => {
+    setSdkLoaded(true);
+
+    const link = document.getElementById("open-store");
+
+    if (link && window.Ecommerce) {
+      link.href = window.Ecommerce.getStoreUrl();
+
+      link.addEventListener("click", (event) => {
+        event.preventDefault();
+        window.Ecommerce.open();
+      });
+    }
+  }}
+/>
       )}
     </footer>
   );
