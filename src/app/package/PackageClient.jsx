@@ -73,7 +73,7 @@ export default function PackageClient() {
       tag: "Max Visibility",
       price: "35,000",
       period: "/ Year",
-      highlightStat: "10 Keywords + 20 Locations + AI/GEO",
+      highlightStat: "10 Keywords + 30 Locations + AI/GEO",
       desc: "For businesses wanting stronger digital visibility",
       isPopular: false,
       theme: {
@@ -88,7 +88,7 @@ export default function PackageClient() {
         "Premium website development",
         "Domain & hosting (1 year)",
         "10 strategic keywords",
-        "20 target locations",
+        "30 target locations",
         "Advanced SEO",
         "Advanced Local SEO",
         "AEO optimization",
